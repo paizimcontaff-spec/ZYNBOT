@@ -1,0 +1,22 @@
+{
+  "name": "faccoes-ecosystem",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ecossistema white-label para gestão de facções (GTA RP / FiveM): bot multi-guild + dashboard web.",
+  "workspaces": ["bot", "web", "prisma"],
+  "scripts": {
+    "setup": "bun install && bun run db:generate && bun run db:push",
+    "dev": "concurrently -k -n BOT,WEB -c cyan,magenta \"cd bot && bun run dev\" \"cd web && bun run dev\"",
+    "dev:bot": "cd bot && bun run dev",
+    "dev:web": "cd web && bun run dev",
+    "build": "cd bot && bun run build && cd ../web && bun run build",
+    "typecheck": "cd bot && bun run typecheck && cd ../web && bun run typecheck",
+    "deploy:commands": "cd bot && bun run deploy",
+    "db:generate": "cd prisma && bun run generate",
+    "db:push": "cd prisma && bun run push",
+    "db:studio": "cd prisma && bun run studio"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

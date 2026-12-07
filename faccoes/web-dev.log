@@ -1,0 +1,27 @@
+$ next dev -p 3000
+ ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\brenn\.config\freebuff-desktop\local-projects\931ef387-93bc-4500-8e88-c1cf702176e9\bun.lock as the root directory.
+ To silence this warning, set `outputFileTracingRoot` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/output#caveats for more information.
+ Detected additional lockfiles: 
+   * C:\Users\brenn\.config\freebuff-desktop\local-projects\931ef387-93bc-4500-8e88-c1cf702176e9\faccoes\bun.lock
+
+   ▲ Next.js 15.5.29
+   - Local:        http://localhost:3000
+   - Network:      http://26.58.88.183:3000
+
+ ✓ Starting...
+ ✓ Ready in 4.5s
+ ○ Compiling / ...
+ ✓ Compiled / in 11.6s (693 modules)
+ GET / 200 in 624ms
+ GET / 200 in 206ms
+ GET / 200 in 346ms
+ ⚠ Cross origin request detected from 127.0.0.1 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ ✓ Compiled in 11.8s (750 modules)
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ GET / 200 in 1906ms
+ ✓ Compiled in 1006ms (234 modules)
+ GET / 200 in 334ms
+[?25h
